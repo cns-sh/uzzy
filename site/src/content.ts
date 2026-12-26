@@ -1,7 +1,7 @@
 // Landing copy for uzzy.app, simplified for v0.6.0 (issue #255) and aligned with GLOSSARY.md.
 export const DOWNLOAD_URL =
-  "https://github.com/aka-cronos/uzzy/releases/latest/download/Uzzy.dmg";
-export const REPO_URL = "https://github.com/aka-cronos/uzzy";
+  "https://github.com/cns-sh/uzzy/releases/latest/download/Uzzy.dmg";
+export const REPO_URL = "https://github.com/cns-sh/uzzy";
 export const MAKER = "akacronos";
 export const X_URL = `https://x.com/${MAKER}`;
 export const VERSION = "0.7.0";

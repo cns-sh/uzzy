@@ -151,7 +151,7 @@ struct UpdateCheckTests {
         await updates.checkFinished()
 
         let request = try #require(await transport.requests.first)
-        #expect(request.url?.absoluteString == "https://api.github.com/repos/aka-cronos/uzzy/releases/latest")
+        #expect(request.url?.absoluteString == "https://api.github.com/repos/cns-sh/uzzy/releases/latest")
         #expect(request.httpMethod == "GET")
         #expect(request.httpBody == nil)
         #expect(request.allHTTPHeaderFields == ["Accept": "application/vnd.github+json", "User-Agent": "Uzzy"])
