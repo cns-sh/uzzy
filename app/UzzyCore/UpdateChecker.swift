@@ -52,10 +52,10 @@ public final class UpdateChecker {
 
     /// The latest release that is neither a draft nor a prerelease, so
     /// release candidates are never offered.
-    nonisolated static let latestRelease = URL(string: "https://api.github.com/repos/aka-cronos/uzzy/releases/latest")!
+    nonisolated static let latestRelease = URL(string: "https://api.github.com/repos/cns-sh/uzzy/releases/latest")!
     /// Where the browser downloads the latest `Uzzy.dmg`, as uzzy.app's
     /// download button does.
-    public nonisolated static let download = URL(string: "https://github.com/aka-cronos/uzzy/releases/latest/download/Uzzy.dmg")!
+    public nonisolated static let download = URL(string: "https://github.com/cns-sh/uzzy/releases/latest/download/Uzzy.dmg")!
     nonisolated static let checkInterval: TimeInterval = 24 * 60 * 60
 
     private let currentVersion: AppVersion?

@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://uzzy.app">uzzy.app</a> · <a href="https://github.com/aka-cronos/uzzy/releases/latest">Download</a>
+  <a href="https://uzzy.app">uzzy.app</a> · <a href="https://github.com/cns-sh/uzzy/releases/latest">Download</a>
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ Since Cursor 3.27, Cursor encrypts its session in `state.vscdb` with a key it ke
 
 ## Install
 
-Download `Uzzy.dmg` from [uzzy.app](https://uzzy.app) or [GitHub Releases](https://github.com/aka-cronos/uzzy/releases/latest), open it and drag Uzzy to Applications. It is signed with Developer ID and notarized by Apple, so it opens like any other app.
+Download `Uzzy.dmg` from [uzzy.app](https://uzzy.app) or [GitHub Releases](https://github.com/cns-sh/uzzy/releases/latest), open it and drag Uzzy to Applications. It is signed with Developer ID and notarized by Apple, so it opens like any other app.
 
 - Requires macOS 27.0 or later on Apple Silicon.
 - Requires, for each provider you use, its official tool installed and signed in: Claude Code (`claude`), Codex CLI (`codex`, signed in with ChatGPT), the Antigravity CLI (`agy`) or Cursor.

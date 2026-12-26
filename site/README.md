@@ -49,7 +49,7 @@ Workers Builds builds and deploys it from this repo: every push to `main` that t
 
 Done once by hand in the Cloudflare dashboard; nothing in the repo does it.
 
-1. **Workers & Pages → Create → Import a repository**, and connect Workers Builds to `aka-cronos/uzzy`. Name the Worker `uzzy-site`, matching `wrangler.jsonc`.
+1. **Workers & Pages → Create → Import a repository**, and connect Workers Builds to `cns-sh/uzzy`. Name the Worker `uzzy-site`, matching `wrangler.jsonc`.
 2. Under the Worker's **Settings → Build**:
    - **Root directory**: `site/`.
    - **Build command**: `pnpm build`. **Deploy command**: `npx wrangler deploy` (the default).
