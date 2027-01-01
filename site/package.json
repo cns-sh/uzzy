@@ -9,11 +9,11 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.10",
-    "@base-ui/react": "^1.9.0",
+    "@astrojs/react": "^7.1.11",
+    "@base-ui/react": "^1.10.0",
     "@phosphor-icons/react": "^2.1.10",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.0",
+    "astro": "^7.5.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "react": "^19.3.1",
@@ -24,10 +24,10 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "typescript": "^6.0.3",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@11.24.0",
   "engines": {
